@@ -1,0 +1,12 @@
+linter:
+  rules:
+    - camel_case_types
+    - camel_case_extensions
+    - file_names
+    - library_names
+    - library_prefixes
+    - non_constant_identifier_names
+    - prefer_final_fields
+    - unnecessary_statements
+    - prefer_const_constructors
+    - prefer_const_literals_to_create_immutables
